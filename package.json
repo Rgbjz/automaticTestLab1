@@ -1,0 +1,20 @@
+{
+  "name": "lab1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha \"test/**/*.spec.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^4.5.0",
+    "mtrx": "^0.1.6"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.4",
+    "nyc": "^17.1.0"
+  }
+}
